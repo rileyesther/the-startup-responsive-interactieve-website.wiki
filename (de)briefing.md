@@ -1,4 +1,4 @@
-##Debriefing Backbase##
+## Debriefing Backbase
 
 Contactgegevens  
 
@@ -12,7 +12,7 @@ Datum terugkoppeling: 25-01-2024
 
  
 
-##Achtergrondinformatie##  
+## Achtergrondinformatie  
 
 Backbase werd opgericht in 2003, heeft op dit moment wereldwijd meer dan 2300 werknemers en 70 verschillende nationaliteiten binnen het bedrijf. De hoofdkantoren van backbase zijn gevestigd in zowel Amsterdam als Atlanta.  
 
@@ -24,13 +24,13 @@ Backbase werkt wereldwijd samen met banken zoals HSBS, RAIFFEISEN, Deutsche Bank
 
  
 
-##Opdrachtomschrijving## 
+## Opdrachtomschrijving
 
 Accelerator Portal. Creëer een eenvoudig te gebruiken overzicht van al onze accelerators (repositories uit GitHub). Zo kan een bedrijf of gebruiker gemakkelijk zoeken naar een accelerator. Volg het ontwerp, maar voel je vrij om het te verbeteren. 
 
  
 
-##Aanleiding##  
+## Aanleiding 
 
 Backbase wil op hun officiële website een geactualiseerd overzicht laten zien van alle beschikbare accelerators.  
 
@@ -38,19 +38,19 @@ De aanleiding van dit initiatief is om de huidige situatie op GitHub aan te pakk
 
  
 
-##Doelstelling##  
+## Doelstelling  
 
 Door een actueel overzicht aan te bieden, zorgt backbase voor duidelijkheid en toegankelijkheid, zodat gebruikers gemakkelijk relevante accelerators kunnen vinden. 
 
  
 
-##Oplevering##  
+## Oplevering 
 
 Ontwikkel en lever een accelerator portal zoals beschreven in het aangeleverde ontwerp. Indien nodig, verbeter eventueel aspecten uit het ontwerp. 
 
  
 
-##Gebruikers van eindresultaat##  
+## Gebruikers van eindresultaat 
 
 De doelgroep van de Accelerator Portal bestaat uit bedrijven en individuen die geïnteresseerd zijn in het verkrijgen van meer informatie of voorbeelden van de apps en diensten die Backbase aanbiedt. 
 
