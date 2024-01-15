@@ -8,3 +8,9 @@ Tijdens het schetsen ben ik begonnen met mobile first als eerst te schetsen omda
 
 
 ![IMG_9896](https://github.com/rileyesther/the-startup-responsive-interactieve-website/assets/144009597/87589f41-35a9-40ac-aeac-f08012ff54cb)
+
+# wireflow interactie
+
+Ik heb een wireflow gemaakt over de interactie die ik ga bouwen in mijn website. Ik ga als het ware een "terug naar boven knop" maken waarbij als de user al best wel ver naar beneden heeft gescrollt, kan de user inplaats van helemaal weer naar boven scrollen deze knop aan klikken en brengt de website de user zelf weer naar boven. De knop zal niet constant aanwezig zijn, deze verschijnt pas als de user ongeveer 4x heeft gescrollt . Hieronder laat ik de wireflow zien.
+
+[Documentscans (2).pdf](https://github.com/rileyesther/the-startup-responsive-interactieve-website/files/13937639/Documentscans.2.pdf)
