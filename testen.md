@@ -1,8 +1,8 @@
 # user test
 
-Testplan
+## Testplan
 
-## Maak een lijst met taken die je wilt testen
+ Maak een lijst met taken die je wilt testen
 
 De gebruiker kan filteren op alfabetische volgorde.
 De gebruiker weet in welk gedeelte van de website hij of zij is doormiddel van de feedback.
