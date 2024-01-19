@@ -13,7 +13,8 @@ Je bent een klant bij back base en wilt graag door hun accelerator portal die st
 
 ## Resultaten usertests
 
-Gebruiker 1: 
+Gebruiker 1: Duidelijk , ik zie goed waar ik ben en waar ik kan filteren.
+
 Gebruiker 2: 
 
 Gebruiker 3:
