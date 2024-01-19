@@ -17,5 +17,5 @@ Gebruiker 1: Duidelijk , ik zie goed waar ik ben en waar ik kan filteren.
 
 Gebruiker 2: Duidelijk overzicht, mooi gebruik van breadcrumbs.
 
-Gebruiker 3:
+Gebruiker 3: Je scenario komt overeen met wat ik als gebruiker heb opgevat van je site. Heel duidelijk wat de bedoeling is van het filtersysteem en wat daar uit moet gebeuren.
 
