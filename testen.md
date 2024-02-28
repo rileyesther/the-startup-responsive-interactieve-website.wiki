@@ -31,13 +31,11 @@ https://github.com/rileyesther/the-startup-responsive-interactieve-website/issue
 Zainab kwam er snel achter dat ik een paar div's had die ik niet goed had afgesloten, ik ben gelijk gaan kijken wat de reden hiervoor was en ben er achter gekomen dat het een copy paste error was toen ik mijn code probeerde te verplaatsten. Het probleem was snel op te lossen en ik had het gelijk aangepast.
 
 ### feedback Nadira 
-[
-](https://github.com/rileyesther/the-startup-responsive-interactieve-website/issues/3)
+https://github.com/rileyesther/the-startup-responsive-interactieve-website/issues/3
 
 Ik liep tegen een probleem aan waar ik niet uit kwam , Nadira vond dit een mooie kans om het probleem te vinden en gelijk dat als issue bij te zetten. ik kon namelijk mijn dropdown menu niet verplaatsen het bleef steeds op een plek. Nadira zag toen al snel dat ik het in de header had gezet in plaats van de body, ik had de code gelijk verplaatst en kon veder met bouwen.
 
 ### feedback Metehan
-[
-](https://github.com/rileyesther/the-startup-responsive-interactieve-website/issues/1)
+https://github.com/rileyesther/the-startup-responsive-interactieve-website/issues/1
 Metehan stelde voor dat ik voor mijn dropdown menu de link ook individuele namen zou geven inplaats van # , ik heb dit alleen op deze manier geleerd dus heb met hem afgesproken dat ik het nu zo laat en volgende keer ga kijken of het inderdaad beter is.
 
